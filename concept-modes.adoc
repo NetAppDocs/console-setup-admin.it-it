@@ -349,7 +349,7 @@ Notare quanto segue:
 
 * BYOL
 +
-Per Cloud Volumes ONTAP, con BYOL sono supportate sia le licenze basate sulla capacità che quelle basate sui nodi.
+Per Cloud Volumes ONTAP, con BYOL è supportata solo la licenza basata sulla capacità.
 
 
 | NO 
@@ -479,12 +479,9 @@ Classificazione NetApp
 Gestione di Licenses and subscriptions
 
 * Solo BYOL è supportato con la modalità privata.
-+
-Per Cloud Volumes ONTAP BYOL, è supportata solo la licenza basata sui nodi. La licenza basata sulla capacità non è supportata. Poiché non è disponibile una connessione Internet outbound, è necessario caricare manualmente il file di licenza di Cloud Volumes ONTAP nella Console.
 
 
-
-https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-manage-node-licenses.html#add-unassigned-licenses["Scopri come aggiungere licenze"^]
+https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-manage-capacity-licenses.html#how-licenses-are-added-to-netapp-console["Scopri come aggiungere licenze"^]
 | NO 
 
 

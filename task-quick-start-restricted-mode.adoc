@@ -129,7 +129,7 @@ Notare quanto segue:
 
 * BYOL
 +
-Per Cloud Volumes ONTAP, con BYOL sono supportate sia le licenze basate sulla capacità che quelle basate sui nodi.
+Per Cloud Volumes ONTAP, con BYOL è supportata solo la licenza basata sulla capacità.
 
 
 | NO 
